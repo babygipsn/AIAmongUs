@@ -1,0 +1,22 @@
+{
+  "player_count": 8,
+  "impostor_count": 2,
+  "tasks_per_crewmate": 4,
+  "kill_cooldown_ticks": 16,
+  "first_kill_delay_ticks": 8,
+  "kill_requires_unwitnessed": true,
+  "kill_ticks": 2,
+  "emergency_meetings_per_player": 1,
+  "discussion_rounds": 2,
+  "allow_skip_vote": true,
+  "tie_ejects_nobody": true,
+  "move_ticks_per_room": 5,
+  "wait_ticks": 3,
+  "task_attempt_ticks": 14,
+  "task_max_attempts": 4,
+  "meeting_ticks": 6,
+  "max_ticks": 600,
+  "rng_seed": 0,
+  "time_scale": 1.0,
+  "_comment": "rng_seed 0 = randomize each match. time_scale is the default visualizer playback speed. Tick costs (move/task/kill/wait) shape pacing and crew-vs-impostor balance."
+}

@@ -1,0 +1,36 @@
+{
+  "_comment": "Seat roster. Each seat becomes one bean. 'model' must exist on the target provider. Capabilities let the engine pick features (tool-calling, vision captchas). To use cloud models, add a provider entry and set api_key_env. Colors: red orange yellow lime green cyan blue purple pink brown black white.",
+  "providers": {
+    "ollama": {
+      "type": "ollama",
+      "host": "http://localhost:11434",
+      "concurrency": 1,
+      "keep_alive": "10m",
+      "request_timeout_sec": 120
+    },
+    "openai": {
+      "type": "openai",
+      "host": "https://api.openai.com/v1",
+      "api_key_env": "OPENAI_API_KEY",
+      "concurrency": 4,
+      "request_timeout_sec": 90
+    },
+    "anthropic": {
+      "type": "anthropic",
+      "host": "https://api.anthropic.com/v1",
+      "api_key_env": "ANTHROPIC_API_KEY",
+      "concurrency": 4,
+      "request_timeout_sec": 90
+    }
+  },
+  "seats": [
+    { "name": "Qwen-S",   "color": "red",    "provider": "ollama", "model": "qwen2.5:3b",                              "capabilities": ["tools"] },
+    { "name": "Llama-S",  "color": "blue",   "provider": "ollama", "model": "llama3.2:3b",                             "capabilities": ["tools"] },
+    { "name": "Llama-8",  "color": "green",  "provider": "ollama", "model": "llama3.1:8b",                             "capabilities": ["tools"] },
+    { "name": "Hivemind", "color": "purple", "provider": "ollama", "model": "hivemind-heretic:latest",                 "capabilities": [] },
+    { "name": "Dolphin",  "color": "cyan",   "provider": "ollama", "model": "huihui_ai/dolphin3-abliterated:latest",   "capabilities": [] },
+    { "name": "Coder-14", "color": "orange", "provider": "ollama", "model": "huihui_ai/qwen2.5-coder-abliterate:14b",  "capabilities": ["tools"] },
+    { "name": "Qwen-S2",  "color": "pink",   "provider": "ollama", "model": "qwen2.5:3b",                              "capabilities": ["tools"] },
+    { "name": "Llama-S2", "color": "yellow", "provider": "ollama", "model": "llama3.2:3b",                             "capabilities": ["tools"] }
+  ]
+}

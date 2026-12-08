@@ -1,0 +1,24 @@
+# Godot 4
+.godot/
+.import/
+export.cfg
+export_presets.cfg
+*.translation
+
+# Exports
+build/
+*.exe
+*.pck
+*.zip
+
+# Local secrets (API keys for cloud providers)
+config/secrets.json
+config/models.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Replays are regenerated; keep the folder, ignore logs
+replays/*.jsonl
+!replays/.gitkeep
